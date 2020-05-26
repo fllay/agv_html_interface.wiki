@@ -3,7 +3,7 @@
 `pico linorobot_ws/src/linorobot/param/navigation/base_local_planner_default_params.yaml`
 
 
-<img width="818" alt="Screen Shot 2563-05-26 at 09 10 41" src="https://user-images.githubusercontent.com/3962267/82854000-641c1f80-9f31-11ea-9710-a3369f6f266b.png">
+
 
 ### Edit AMCL 
 
