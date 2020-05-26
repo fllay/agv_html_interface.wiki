@@ -1,3 +1,10 @@
+### Global planer
+
+`pico linorobot_ws/src/linorobot/param/navigation/move_base_params.yaml`
+
+
+
+
 ### Simtime
 
 `pico linorobot_ws/src/linorobot/param/navigation/base_local_planner_default_params.yaml`
