@@ -1,4 +1,10 @@
-Edit AMCL 
+### Simtime
+
+`pico linorobot_ws/src/linorobot/param/navigation/base_local_planner_default_params.yaml`
+
+
+
+### Edit AMCL 
 
 `pico linorobot_ws/src/linorobot/launch/include/amcl.launch `
 
