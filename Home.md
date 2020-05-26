@@ -5,12 +5,18 @@
 <img width="836" alt="Screen Shot 2563-05-26 at 09 23 11" src="https://user-images.githubusercontent.com/3962267/82854466-b578de80-9f32-11ea-8100-40a1b8e13b74.png">
 
 
-### Simtime
+### How to tune `sim time`
 
 `pico linorobot_ws/src/linorobot/param/navigation/base_local_planner_default_params.yaml`
 
 
 <img width="819" alt="Screen Shot 2563-05-26 at 09 18 53" src="https://user-images.githubusercontent.com/3962267/82854290-2f5c9800-9f32-11ea-9eb3-46fba1bb66f1.png">
+
+### Goal distance tolerance
+
+`pico linorobot_ws/src/linorobot/param/navigation/base_local_planner_default_params.yaml`
+
+<img width="818" alt="Screen Shot 2563-05-26 at 09 30 31" src="https://user-images.githubusercontent.com/3962267/82854764-9fb7e900-9f33-11ea-894e-3a88a0178237.png">
 
 ### Edit AMCL 
 
