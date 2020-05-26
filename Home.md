@@ -43,7 +43,7 @@
 ### Laser scan location
 **File location:**
 
-`sudo pico linorobot_ws/src/linorobot/launch/include/laser.launch` 
+`pico linorobot_ws/src/linorobot/launch/include/laser.launch` 
 
 **Detail descriptions**
 
