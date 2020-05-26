@@ -1,4 +1,5 @@
 ### Global planer
+**File location:**
 
 `pico linorobot_ws/src/linorobot/param/navigation/move_base_params.yaml`
 
@@ -6,20 +7,20 @@
 
 
 ### How to tune `sim time`
-
+**File location:**
 `pico linorobot_ws/src/linorobot/param/navigation/base_local_planner_default_params.yaml`
 
 
 <img width="819" alt="Screen Shot 2563-05-26 at 09 18 53" src="https://user-images.githubusercontent.com/3962267/82854290-2f5c9800-9f32-11ea-9eb3-46fba1bb66f1.png">
 
 ### Goal distance tolerance
-
+**File location:**
 `pico linorobot_ws/src/linorobot/param/navigation/base_local_planner_default_params.yaml`
 
 <img width="818" alt="Screen Shot 2563-05-26 at 09 30 31" src="https://user-images.githubusercontent.com/3962267/82854764-9fb7e900-9f33-11ea-894e-3a88a0178237.png">
 
 ### Edit AMCL 
-
+**File location:**
 `pico linorobot_ws/src/linorobot/launch/include/amcl.launch `
 
 <img width="1124" alt="Screen Shot 2563-05-26 at 09 10 22" src="https://user-images.githubusercontent.com/3962267/82853991-5ff00200-9f31-11ea-9f13-ab136d408d48.png">
