@@ -38,3 +38,12 @@
 <img width="818" alt="Screen Shot 2563-05-26 at 09 10 41" src="https://user-images.githubusercontent.com/3962267/82854000-641c1f80-9f31-11ea-9710-a3369f6f266b.png">
 <img width="813" alt="Screen Shot 2563-05-26 at 09 26 52" src="https://user-images.githubusercontent.com/3962267/82854608-1e605680-9f33-11ea-856a-fa9e659253f9.png">
 <img width="810" alt="Screen Shot 2563-05-26 at 09 26 59" src="https://user-images.githubusercontent.com/3962267/82854614-21f3dd80-9f33-11ea-8d99-552828bbb093.png">
+
+
+### Laser scan location
+**File location:**
+
+`sudo pico linorobot_ws/src/linorobot/launch/include/laser.launch` 
+
+**Detail descriptions**
+
