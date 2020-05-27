@@ -1,4 +1,4 @@
-###&#x1F534; Global planer 
+###  &#x1F534; Global planer 
 **File location:**
 
 `pico linorobot_ws/src/linorobot/param/navigation/move_base_params.yaml`
@@ -8,7 +8,7 @@
 <img width="836" alt="Screen Shot 2563-05-26 at 09 23 11" src="https://user-images.githubusercontent.com/3962267/82854466-b578de80-9f32-11ea-8100-40a1b8e13b74.png">
 
 
-###&#x1F534;  How to tune `sim time`
+### &#x1F534;  How to tune `sim time`
 **File location:**
 
 `pico linorobot_ws/src/linorobot/param/navigation/base_local_planner_default_params.yaml`
@@ -17,7 +17,7 @@
 
 <img width="819" alt="Screen Shot 2563-05-26 at 09 18 53" src="https://user-images.githubusercontent.com/3962267/82854290-2f5c9800-9f32-11ea-9eb3-46fba1bb66f1.png">
 
-###&#x1F534;  Goal distance tolerance
+### &#x1F534;  Goal distance tolerance
 **File location:**
 
 `pico linorobot_ws/src/linorobot/param/navigation/base_local_planner_default_params.yaml`
@@ -26,7 +26,7 @@
 
 <img width="818" alt="Screen Shot 2563-05-26 at 09 30 31" src="https://user-images.githubusercontent.com/3962267/82854764-9fb7e900-9f33-11ea-894e-3a88a0178237.png">
 
-###&#x1F534;  Edit AMCL 
+### &#x1F534;  Edit AMCL 
 **File location:**
 
 `pico linorobot_ws/src/linorobot/launch/include/amcl.launch `
@@ -40,7 +40,7 @@
 <img width="810" alt="Screen Shot 2563-05-26 at 09 26 59" src="https://user-images.githubusercontent.com/3962267/82854614-21f3dd80-9f33-11ea-8d99-552828bbb093.png">
 
 
-###&#x1F534;  Laser scan location
+### &#x1F534;  Laser scan location
 **File location:**
 
 `pico linorobot_ws/src/linorobot/launch/include/laser.launch` 
