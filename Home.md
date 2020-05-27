@@ -1,4 +1,4 @@
-### Global planer &#x1F534;
+### &#x1F534;Global planer 
 **File location:**
 
 `pico linorobot_ws/src/linorobot/param/navigation/move_base_params.yaml`
