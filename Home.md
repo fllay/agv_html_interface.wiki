@@ -1,3 +1,5 @@
+$\color{\definecolor{alizarin}{rgb}{0.82, 0.1, 0.26}}{your-text-here}$
+
 ### Global planer
 **File location:**
 
