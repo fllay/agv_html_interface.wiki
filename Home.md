@@ -1,6 +1,4 @@
-$\color{\definecolor{alizarin}{rgb}{0.82, 0.1, 0.26}}{your-text-here}$
-
-### Global planer
+### Global planer &#x1F534;
 **File location:**
 
 `pico linorobot_ws/src/linorobot/param/navigation/move_base_params.yaml`
