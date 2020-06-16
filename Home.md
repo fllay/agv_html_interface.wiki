@@ -106,5 +106,5 @@ Change
 to 
 
 ```xml  
-    <arg name="frame_id" default="laser"/> 
+<arg name="frame_id" default="laser"/> 
 ```
