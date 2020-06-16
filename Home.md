@@ -59,6 +59,6 @@
 
 `catkin_make`
 
-`cp /home/pi/linorobot_ws/src/sick_scan/launch/sick_tim_5xx.launch /home/pi/linorobot_ws/src/linorobot/launch/include/lidar/`
+`cp ~/linorobot_ws/src/sick_scan/launch/sick_tim_5xx.launch  ~/linorobot_ws/src/linorobot/launch/include/lidar/`
 
 `cd /home/pi/linorobot_ws/src/linorobot/launch/include/lidar/`
