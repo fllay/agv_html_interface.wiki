@@ -51,17 +51,26 @@
 
 
 ### &#x1F534;  Install Sick Lidar
+
+First, git clone ROS Sick scan 
+
 `cd /home/pi/linorobot_ws/src`
 
 `git clone https://github.com/SICKAG/sick_scan.git`
 
 `cd ..`
 
+Install sick scan package
+
 `catkin_make`
+
+Copy the launch file to Linorobot package
 
 `cp ~/linorobot_ws/src/sick_scan/launch/sick_tim_5xx.launch  ~/linorobot_ws/src/linorobot/launch/include/lidar/`
 
 `cd /home/pi/linorobot_ws/src/linorobot/launch/include/lidar/`
+
+Edit the launch file to change the IP address and frame_id
 
 `pico sick_tim_5xx.launch`
 
@@ -135,5 +144,6 @@ Change to
     <!-- Publish static transform of the laser. Define your sensor offset here -->
     <node pkg="tf2_ros" type="static_transform_publisher" name="base_link_to_laser" args="-0.015 0 0.15 0 0 0  /base_link /laser"/>
 </launch>
-
 ```
+
+Reboot 
