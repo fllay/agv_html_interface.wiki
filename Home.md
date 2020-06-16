@@ -95,12 +95,16 @@
 Change  
 ```xml 
 <arg name="hostname" default="192.168.0.1"/>
-``` to SICK IP address
+``` 
+to SICK IP address
 
 Change 
-```xml <arg name="frame_id" default="cloud"/> ``` 
+
+```xml <arg name="frame_id" default="cloud"/> 
+``` 
 
 to 
 
 ```xml  
-    <arg name="frame_id" default="laser"/> ```
+    <arg name="frame_id" default="laser"/> 
+```
