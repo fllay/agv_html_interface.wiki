@@ -52,8 +52,13 @@
 
 ### &#x1F534;  Install Sick Lidar
 `cd /home/pi/linorobot_ws/src`
+
 `git clone https://github.com/SICKAG/sick_scan.git`
+
 `cd ..`
+
 `catkin_make`
+
 `cp /home/pi/linorobot_ws/src/sick_scan/launch/sick_tim_5xx.launch /home/pi/linorobot_ws/src/linorobot/launch/include/lidar/`
+
 `cd /home/pi/linorobot_ws/src/linorobot/launch/include/lidar/`
