@@ -113,5 +113,27 @@ Save file. Then edit laser scan launch file laser.launch
 
 `pico /home/pi/linorobot_ws/src/linorobot/launch/include/laser.launch`
 
+```xml
+<launch>
+    <!-- Run Linorobot compatible laser drivers. Takes reference from env var LINOLIDAR. ie. export LINOLIDAR=xv11 -->
+    <include file="$(find linorobot)/launch/include/lidar/$(env LINOLIDAR).launch" />
+
+    <!-- Publish static transform of the laser. Define your sensor offset here -->
+    <node pkg="tf2_ros" type="static_transform_publisher" name="base_link_to_laser" args="-0.015 0 0.15 0 0 0  /base_link /laser"/>
+</launch>
+
+```
+
+Change to 
 
 
+```xml
+<launch>
+    <!-- Run Linorobot compatible laser drivers. Takes reference from env var LINOLIDAR. ie. export LINOLIDAR=xv11 -->
+    <!--<include file="$(find linorobot)/launch/include/lidar/$(env LINOLIDAR).launch" />-->
+    <include file="$(find linorobot)/launch/include/lidar/sick_tim_5xx.launch" />
+    <!-- Publish static transform of the laser. Define your sensor offset here -->
+    <node pkg="tf2_ros" type="static_transform_publisher" name="base_link_to_laser" args="-0.015 0 0.15 0 0 0  /base_link /laser"/>
+</launch>
+
+```
