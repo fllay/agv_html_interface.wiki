@@ -108,3 +108,10 @@ to
 ```xml  
 <arg name="frame_id" default="laser"/> 
 ```
+
+Save file. Then edit laser scan launch file laser.launch
+
+`pico /home/pi/linorobot_ws/src/linorobot/launch/include/laser.launch`
+
+
+
