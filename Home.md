@@ -92,7 +92,15 @@
 ```
 
 
-Change  ```xml<arg name="hostname" default="192.168.0.1"/>``` to SICK IP address
+Change  
+```xml 
+<arg name="hostname" default="192.168.0.1"/>
+``` to SICK IP address
 
-Change ```xml <arg name="frame_id" default="cloud"/> ``` to ```xml  
+Change 
+```xml <arg name="frame_id" default="cloud"/> ``` 
+
+to 
+
+```xml  
     <arg name="frame_id" default="laser"/> ```
