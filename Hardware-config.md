@@ -1,4 +1,4 @@
-### &#x1F534;  Install Sick Lidar
+### &#x1F534;  Install SICK LiDAR
 
 First, git clone ROS Sick scan 
 
