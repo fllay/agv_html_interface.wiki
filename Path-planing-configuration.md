@@ -49,4 +49,26 @@
 
 <img width="800" alt="Screen Shot 2563-05-26 at 09 42 39" src="https://user-images.githubusercontent.com/3962267/82855368-55d00280-9f35-11ea-9a44-7a2b1ba47d15.png">
 
+### &#x1F534;  Change robot maximum speed
 
+**File location:**
+pico linorobot_ws/src/linorobot/param/navigation/local_costmap_params.yaml
+
+
+```
+local_costmap:
+  global_frame: /odom
+  robot_base_frame: /base_footprint
+  update_frequency: 1.0 #before 5.0
+  publish_frequency: 2.0 #before 2.0
+  static_map: false
+  rolling_window: true
+  width: 2.5 
+  height: 2.5
+  resolution: 0.05 #increase to for higher res 0.025
+  transform_tolerance: 0.5
+  cost_scaling_factor: 5
+  inflation_radius: 0.55
+```
+
+Change ```  width: 2.5  ``` and ```height: 2.5 ``` to adjust speed
