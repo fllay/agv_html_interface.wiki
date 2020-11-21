@@ -71,4 +71,4 @@ local_costmap:
   inflation_radius: 0.55
 ```
 
-Change ```  width: 2.5  ``` and ```height: 2.5 ``` to adjust speed
+Change ```  width: 2.5  ``` and ```height: 2.5 ``` to adjust speed. The reference is in the link [here](https://answers.ros.org/question/12066/move_basebase_local_planner-maximum-velocity/)
